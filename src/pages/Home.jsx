@@ -1,21 +1,35 @@
 import React from 'react';
-
+import msec1 from '../assets/msec1.png';
+import msec2 from '../assets/msec2.png';
+import msec3 from '../assets/msec3.png';
+import msec4 from '../assets/msec4.png';
+import headcontent from '../assets/headcontent.png';
+import headcontent2 from '../assets/headcontent2.png';
+import backhead from '../assets/backhead.png';
+import col1 from '../assets/col1.png';
+import col2 from '../assets/col2.png';
+import col3 from '../assets/col3.png';
+import col4 from '../assets/col4.png';
+import col5 from '../assets/col5.png';
+import col6 from '../assets/col6.png';
+import col7 from '../assets/col7.png';
+import backsale from '../assets/backsale.png';
 export default function LuxuryPerfumeWebsite() {
   const products = [
-    { id: 1, name: 'Luxurious Elixir Royale', price: 850, img: 'https://images.unsplash.com/photo-1541643600914-78b084683601?w=400' },
-    { id: 2, name: 'The Golden Legacy', price: 920, img: 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=400' },
-    { id: 3, name: 'Luxurious Elixir', price: 780, img: 'https://images.unsplash.com/photo-1588405748880-12d1d2a59df9?w=400' },
-    { id: 4, name: 'Luxurious Essence', price: 1200, img: 'https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400' }
+    { id: 1, name: 'Luxurious Elixir Royale', price: 850, img: msec1 },
+    { id: 2, name: 'The Golden Legacy', price: 920, img: msec2 },
+    { id: 3, name: 'Luxurious Elixir', price: 780, img: msec3 },
+    { id: 4, name: 'Luxurious Essence', price: 1200, img: msec4 }
   ];
 
   const collections = [
-    { name: 'Designer Modern Collection', img: 'https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=400' },
-    { name: 'Tribal Essentials Collection', img: 'https://images.unsplash.com/photo-1590736969955-71cc94901144?w=400' },
-    { name: 'Heritage Collection', img: 'https://images.unsplash.com/photo-1547887537-6158d64c35b3?w=400' },
-    { name: 'Essential Seasonals Collection', img: 'https://images.unsplash.com/photo-1528821128474-27f963b062bf?w=400' },
-    { name: 'Whispering Woods Collection', img: 'https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=400' },
-    { name: 'Liquid Illusion Treasures', img: 'https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=400' },
-    { name: 'Timeless Serenity Collection', img: 'https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=400' }
+    { name: 'Designer Modern Collection', img: col1 },
+    { name: 'Tribal Essentials Collection', img: col2 },
+    { name: 'Heritage Collection', img: col3 },
+    { name: 'Essential Seasonals Collection', img: col4 },
+    { name: 'Whispering Woods Collection', img: col5 },
+    { name: 'Liquid Illusion Treasures', img: col6 },
+    { name: 'Timeless Serenity Collection', img: col7 }
   ];
 
   const articles = [
@@ -39,18 +53,7 @@ export default function LuxuryPerfumeWebsite() {
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Navigation */}
-      <nav className="fixed top-0 w-full bg-black/90 backdrop-blur-sm z-50 border-b border-amber-900/20">
-        <div className="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
-          <h1 className="text-2xl font-bold text-amber-500">Local Face</h1>
-          
-          <div className="flex gap-8">
-            <a href="#home" className="hover:text-amber-500 transition">Home</a>
-            <a href="#products" className="hover:text-amber-500 transition">Products</a>
-            <a href="#collections" className="hover:text-amber-500 transition">Collections</a>
-            <a href="#articles" className="hover:text-amber-500 transition">Articles</a>
-          </div>
-        </div>
-      </nav>
+     
 
       {/* Hero Section */}
       <section id="home" className="pt-20 min-h-screen flex items-center justify-center relative overflow-hidden">
@@ -69,32 +72,49 @@ export default function LuxuryPerfumeWebsite() {
           </div>
           <div className="flex justify-center">
             <img 
-              src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600" 
+              src={headcontent} 
               alt="Luxury Perfume"
-              className="w-96 h-96 object-cover rounded-lg shadow-2xl shadow-amber-900/50"
+              className="w-[430px] h-[769px] object-cover rounded-lg  "
             />
           </div>
         </div>
       </section>
 
       {/* Welcome Section */}
-      <section className="py-20 bg-gradient-to-b from-black to-amber-950/10">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <h3 className="text-4xl font-bold mb-6 text-amber-500">Welcome to Local Face</h3>
-          <p className="text-gray-300 leading-relaxed">
-            Welcome to Local Face Perfumery, where the spirit of victory sets the stage for an exceptional olfactory journey. Founded on a legacy of triumph, our boutique fragrance house seamlessly blends tradition with innovation. Each meticulously crafted scent embodies the essence of success, empowering individuals to embrace their unique journeys. At Local Face, we believe that every scent is a celebration, a moment captured in fragrance.
-          </p>
-        </div>
-      </section>
+      <section
+  className="relative py-20 bg-gradient-to-b from-black to-amber-950/10 bg-cover bg-center"
+  style={{
+    backgroundImage: `url(${backhead})`
+  }}
+>
+  <div className="relative max-w-4xl h-88 mx-auto px-4 text-center">
+    <h3 className="text-4xl font-bold mb-6 text-amber-500">
+      Welcome to Local Face
+    </h3>
+    <p className="text-gray-300 leading-relaxed">
+      Welcome to Local Face Perfumery, where the spirit of victory sets the stage
+      for an exceptional olfactory journey. Founded on a legacy of triumph, our
+      boutique fragrance house seamlessly blends tradition with innovation. Each
+      meticulously crafted scent embodies the essence of success, empowering
+      individuals to embrace their unique journeys. At Local Face, we believe
+      that every scent is a celebration, a moment captured in fragrance.
+    </p>
+  </div>
+</section>
+
+      
+      
+      
+     
 
       {/* Values Section */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
             <img 
-              src="https://images.unsplash.com/photo-1590736969955-71cc94901144?w=500" 
+              src={headcontent2} 
               alt="Perfume Bottle with Nature"
-              className="w-full max-w-md rounded-lg shadow-2xl"
+              className=" w-167.5 h-143.25 rounded-lg shadow-2xl"
             />
           </div>
           <div>
@@ -109,6 +129,13 @@ export default function LuxuryPerfumeWebsite() {
         </div>
       </section>
 
+    
+      
+    
+     
+        
+       
+
       {/* Best Selling Products */}
       <section id="products" className="py-20 bg-gradient-to-b from-black to-amber-950/10">
         <div className="max-w-7xl mx-auto px-4">
@@ -119,13 +146,11 @@ export default function LuxuryPerfumeWebsite() {
                 <img 
                   src={product.img} 
                   alt={product.name}
-                  className="w-full h-48 object-cover rounded-lg mb-4"
+                  className="w-62.5 h-68 object-cover rounded-lg mb-4"
                 />
                 <h4 className="text-lg font-semibold mb-2 text-center">{product.name}</h4>
                 <p className="text-amber-500 text-xl font-bold text-center mb-4">${product.price}</p>
-                <button className="w-full bg-amber-600 hover:bg-amber-700 text-white py-2 rounded transition text-sm">
-                  View Details
-                </button>
+               
               </div>
             ))}
           </div>
@@ -155,21 +180,22 @@ export default function LuxuryPerfumeWebsite() {
       </section>
 
       {/* Sale Banner */}
-      <section className="py-20 bg-gradient-to-r from-amber-950/20 to-black">
-        <div className="max-w-7xl mx-auto px-4 text-center">
-          <img 
-            src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=400" 
-            alt="Sale Perfume"
-            className="w-48 h-48 object-cover rounded-lg mx-auto mb-6 shadow-2xl"
-          />
+      <section 
+      className="relative py-20 bg-gradient-to-b from-black to-amber-950/10 bg-cover bg-center"
+  style={{
+    backgroundImage: `url(${backsale})`
+  }}>
+        <div className="max-w-7xl max-w-4xl h-112 mx-7.5 px-4  content-center">
+         
           <h3 className="text-5xl font-bold mb-4">Perfume Year-End Sale!</h3>
           <p className="text-3xl text-amber-500 font-bold mb-6">Up to 50% OFF</p>
-          <p className="text-gray-300 mb-8 max-w-2xl mx-auto">
+          <p className="text-gray-300 mb-8 max-w-2xl ">
             Discover an aromatic collection of enchanting scents at unbeatable prices during our exclusive sale!
           </p>
           <button className="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-lg transition transform hover:scale-105">
             Explore Deals
           </button>
+            
         </div>
       </section>
 
